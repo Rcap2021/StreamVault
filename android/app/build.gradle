@@ -32,9 +32,9 @@ android {
         release {
             if (project.hasProperty('KEYSTORE_FILE')) {
                 storeFile file(KEYSTORE_FILE)
-                storePassword System.getenv('KEYSTORE_PASSWORD') ?: ''
-                keyAlias System.getenv('KEY_ALIAS') ?: 'streamvault'
-                keyPassword System.getenv('KEY_PASSWORD') ?: ''
+                storePassword project.property('KEYSTORE_PASSWORD')
+                keyAlias project.property('KEY_ALIAS')
+                keyPassword project.property('KEY_PASSWORD')
             } else {
                 storeFile file('debug.keystore')
                 storePassword 'android'

@@ -1,1 +1,0 @@
-/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/24n2h2b4/obj/arm64-v8a

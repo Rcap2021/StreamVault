@@ -1,0 +1,10 @@
+{
+  "enabled": true,
+  "prefabPath": "/root/.gradle/caches/modules-2/files-2.1/com.google.prefab/cli/2.1.0/aa32fec809c44fa531f01dcfb739b5b3304d3050/cli-2.1.0-all.jar",
+  "packages": [
+    "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab",
+    "/root/.gradle/caches/transforms-4/1ed30335dc108a2326e9104f003d18dd/transformed/jetified-hermes-android-0.74.2-debug/prefab",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-reanimated/android/build/intermediates/prefab_package/debug/prefab",
+    "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab"
+  ]
+}

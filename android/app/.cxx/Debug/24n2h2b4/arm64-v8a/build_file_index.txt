@@ -1,0 +1,1 @@
+/root/projects/stremwi/StreamVault/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt

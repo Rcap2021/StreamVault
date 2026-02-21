@@ -1,0 +1,282 @@
+{
+  "buildFiles": [
+    "/root/projects/stremwi/StreamVault/node_modules/@react-native-async-storage/async-storage/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/@react-native-community/netinfo/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-gesture-handler/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-mmkv/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-reanimated/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-safe-area-context/android/src/main/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-screens/android/src/main/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native-vector-icons/android/build/generated/source/codegen/jni/CMakeLists.txt",
+    "/root/projects/stremwi/StreamVault/node_modules/react-native/ReactAndroid/cmake-utils/default-app-setup/CMakeLists.txt"
+  ],
+  "cleanCommandsComponents": [
+    [
+      "/opt/android-sdk/cmake/3.22.1/bin/ninja",
+      "-C",
+      "/root/projects/stremwi/StreamVault/android/app/.cxx/Debug/235r434q/armeabi-v7a",
+      "clean"
+    ]
+  ],
+  "buildTargetsCommandComponents": [
+    "/opt/android-sdk/cmake/3.22.1/bin/ninja",
+    "-C",
+    "/root/projects/stremwi/StreamVault/android/app/.cxx/Debug/235r434q/armeabi-v7a",
+    "{LIST_OF_TARGETS_TO_BUILD}"
+  ],
+  "libraries": {
+    "appmodules::@6890427a1f51a3e7e1df": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "appmodules",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libappmodules.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/fabricjni/libs/android.armeabi-v7a/libfabricjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_newarchdefaults/libs/android.armeabi-v7a/libreact_newarchdefaults.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_cxxreactpackage/libs/android.armeabi-v7a/libreact_cxxreactpackage.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_legacyviewmanagerinterop/libs/android.armeabi-v7a/librrc_legacyviewmanagerinterop.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/runtimeexecutor/libs/android.armeabi-v7a/libruntimeexecutor.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnasyncstorage.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_RNCNetInfoSpec.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rngesturehandler_codegen.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_reactnativemmkv.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnreanimated.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_safeareacontext.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnscreens.so",
+        "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_RNVectorIconsSpec.so",
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_RNCNetInfoSpec::@c36c96bfd5b5770618a5": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_RNCNetInfoSpec",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_RNCNetInfoSpec.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_RNVectorIconsSpec::@479809fae146501fd34d": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_RNVectorIconsSpec",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_RNVectorIconsSpec.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_reactnativemmkv::@53a90ad335aa3dba27a5": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_reactnativemmkv",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_reactnativemmkv.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_rnasyncstorage::@1596841e19ec5b9eeffe": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_rnasyncstorage",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnasyncstorage.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_rngesturehandler_codegen::@39f233abcd2c728bc6ec": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_rngesturehandler_codegen",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rngesturehandler_codegen.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_rnreanimated::@8afabad14bfffa3f8b9a": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_rnreanimated",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnreanimated.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_imagemanager/libs/android.armeabi-v7a/libreact_render_imagemanager.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_image/libs/android.armeabi-v7a/librrc_image.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_rnscreens::@25bcbd507e98d3a854ad": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_rnscreens",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_rnscreens.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    },
+    "react_codegen_safeareacontext::@7984cd80db47aa7b952a": {
+      "toolchain": "toolchain",
+      "abi": "armeabi-v7a",
+      "artifactName": "react_codegen_safeareacontext",
+      "output": "/root/projects/stremwi/StreamVault/android/app/build/intermediates/cxx/Debug/235r434q/obj/armeabi-v7a/libreact_codegen_safeareacontext.so",
+      "runtimeFiles": [
+        "/root/.gradle/caches/transforms-4/62fe63278d68cee07e0ffc817972ddf0/transformed/jetified-fbjni-0.6.0/prefab/modules/fbjni/libs/android.armeabi-v7a/libfbjni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/folly_runtime/libs/android.armeabi-v7a/libfolly_runtime.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/glog/libs/android.armeabi-v7a/libglog.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/jsi/libs/android.armeabi-v7a/libjsi.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_codegen_rncore/libs/android.armeabi-v7a/libreact_codegen_rncore.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_debug/libs/android.armeabi-v7a/libreact_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_nativemodule_core/libs/android.armeabi-v7a/libreact_nativemodule_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_core/libs/android.armeabi-v7a/libreact_render_core.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_debug/libs/android.armeabi-v7a/libreact_render_debug.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_graphics/libs/android.armeabi-v7a/libreact_render_graphics.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_mapbuffer/libs/android.armeabi-v7a/libreact_render_mapbuffer.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_render_componentregistry/libs/android.armeabi-v7a/libreact_render_componentregistry.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/react_utils/libs/android.armeabi-v7a/libreact_utils.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/rrc_view/libs/android.armeabi-v7a/librrc_view.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/turbomodulejsijni/libs/android.armeabi-v7a/libturbomodulejsijni.so",
+        "/root/.gradle/caches/transforms-4/467b985404bb0005fdaa5d27e3081006/transformed/jetified-react-android-0.74.2-debug/prefab/modules/yoga/libs/android.armeabi-v7a/libyoga.so"
+      ]
+    }
+  },
+  "toolchains": {
+    "toolchain": {
+      "cCompilerExecutable": "/opt/android-sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang.lld",
+      "cppCompilerExecutable": "/opt/android-sdk/ndk/26.1.10909125/toolchains/llvm/prebuilt/linux-x86_64/bin/clang++.lld"
+    }
+  },
+  "cFileExtensions": [],
+  "cppFileExtensions": [
+    "cpp"
+  ]
+}
